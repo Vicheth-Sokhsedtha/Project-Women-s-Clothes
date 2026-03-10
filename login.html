@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"/>
+
+  <style>
+    body{
+      width:100%;
+      height:100vh;
+       background: radial-gradient(rgb(201, 110, 64), rgb(90, 233, 181));
+       background-image: url(https://i.pinimg.com/736x/4a/2f/56/4a2f56840b30200ae3b1617349a6e6a2.jpg);
+       background-repeat: no-repeat;
+       background-size: cover;
+    }
+    form {
+      width: 400px;
+      margin: 50px auto;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: rgba(0,0,0,0.35) 0px 5px 15px;
+      position: relative;
+       /* width:100%;
+      height:100vh; */
+      background: radial-gradient(rgb(204, 149, 156), rgb(179, 146, 67));
+
+    }
+    .form-group {
+      position: relative;
+    }
+    i {
+      font-size: 20px;
+      position: absolute;
+      
+      top: 28px;
+      right: 10px;
+      cursor: pointer;
+    }
+    .bi-eye-slash {
+      display: none;
+    }
+    .hidden {
+      display: none;
+    }
+    #login{
+      background: radial-gradient(rgba(249, 151, 184, 0.756), rgb(231, 194, 130));
+    }
+  </style>
+</head>
+<body>
+  <!-- Login Form -->
+  <div class="Login" id="loginForm">
+    <form action="" class="formLogin">
+      <h3 class="text-center">Login</h3>
+
+      <div class="form-group mb-3">
+        <label for="email">Email</label>
+        <input type="email" class="form-control" id="email" placeholder="email">
+      </div>
+
+      <div class="form-group mb-3">
+        <label for="password">Password</label>
+        <input type="password" class="form-control" id="password" placeholder="Enter password">
+        <i class="bi bi-eye" id="eye1"></i>
+        <i class="bi bi-eye-slash" id="eyeSlash1"></i>
+      </div>
+
+      <div class="form-group mb-3">
+        <label for="confirmPassword">Confirm Password</label>
+        <input type="password" class="form-control" id="confirmPassword" placeholder="Confirm password">
+        <i class="bi bi-eye" id="eye2"></i>
+        <i class="bi bi-eye-slash" id="eyeSlash2"></i>
+      </div>
+
+      <a href="/index.html"><button class="btn btn-primary mt-3 w-100" onclick="login"id="login">Login</button></a>
+      <div class="result"></div>
+    </form>
+  </div>
+  
+
+  <script src="login.js"></script>
+</body>
+</html>

@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Élégante - Sedtha Fashion</title>
+    <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container " >
+            <a href="#home" class="logo"><img  style="width: 70px; height: 70px; margin-top: 14px; border-radius: 50%;"src="Images/Logo.png" alt=""></a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#collections"class="nav-link">Collections</a>
+                        <div class="dropdown-content">  
+                                <ul>
+                                    <li><a href="#skirt">skirt</a></li>
+                                    <li><a href="#jean">Jean</a></li>
+                                    <li><a href="#pant">Pant</a></li>
+                                    <li><a href="#hight-heel">Hight heel</a></li>
+                                    <li><a href="#snacker">Snackers</a></li>
+                                    <li><a href="#shirt">Shirt</a></li>           
+                                </ul>     
+                        </div>
+                </li>
+                
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="btnSearch" >
+                <input type="text" placeholder="Search..." class="search-input " >
+                <button class="search-button" ><i class="bi bi-search"></i>Search</button>
+            </div>
+
+           
+            <div class="">
+                <a href="/login.html"><button class="btnLogin" style="display: show;">Login</button></a>
+            </div>
+            
+            
+            <div class="hamburger" id="hamburger">
+                <i class="bi bi-list"></i>
+            </div>
+        </div>
+    </nav>
+    
+
+    <!-- Home -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Sedtha Fashion</h1>
+            <p>Discover our curated collection of sophisticated women's fashion that celebrates your unique style and grace.</p>
+            <a href="#collections" class="cta-button">SHOP NOW</a>
+        </div>
+        
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section featured">
+        <div class="container">
+            <div class="featured-content">
+                <div class="featured-text">
+                    <h3>Crafted for the Modern Woman</h3>
+                    <p>Each piece in our collection is thoughtfully designed with attention to detail, quality craftsmanship, and timeless appeal. We believe that true elegance comes from confidence, and our clothing is designed to make you feel beautiful, powerful, and authentically you.</p>
+                    <p>From everyday essentials to statement pieces, our curated selection celebrates femininity in all its forms.</p>
+                    <a href="#collections" class="featured-button">EXPLORE COLLECTION</a>
+                </div>
+                <div class="featured-slider">
+                    <div class="featured-slides" id="featured-slides">
+                        <div class="featured-slide" >
+                            <img src="Images/slide-feature1.jpg" alt="">
+                        </div>
+                        <div class="featured-slide"style="width:100px">
+                            <img src="Images/slide-feature2.jpg" alt="">
+                        </div>
+                    </div>
+                   
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections  -->
+    <section id="collections" class="section">
+        <div id ="skirt"class="container">
+            <h2 class="section-title">Skirt</h2>
+            <p class="section-subtitle">Discover our latest arrivals featuring contemporary designs that blend classic elegance with modern sophistication.</p>
+            <div class="collections-container">
+                <button class="collections-nav collections-prev" id="collections-prev">‹</button>
+                <button class="collections-nav collections-next" id="collections-next">›</button>
+                <div class="collections-wrapper">
+                    <div class="collections-grid">
+                        <div class="collection-card fade-in">
+                            <div class="collection-image" style="display: flex; justify-content: center;">
+                                <img  src="Images/skirt-bg1.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>A-line skirt</h3>
+                                <p>This skirt is made from a soft and comfortable fabric.</p>
+                                <div class="collection-price">From $20</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image" style="display: flex; justify-content: center; ">
+                                <img  margin-top:15px;" src="Images/skirt-bg2.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>A-line skirt</h3>
+                                <p>The skirt is made from a smooth fabric.</p>
+                                <div class="collection-price">From $20</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image"style="display: flex; justify-content: center;">
+                                <img style="width:170px; height:220px; margin-top:20px;" src="Images/skirt-bg3.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Midi skirt</h3>
+                                <p>This is a beige midi skirt with a high waist and pleated design.</p>
+                                <div class="collection-price">From $30</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/skirt-bg4.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Midi skirt</h3>
+                                <p>This midi skirt is designed with box pleats that add volume and structure. </p>
+                                <div class="collection-price">From $20</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/skirt-bg5.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>A-line skirt</h3>
+                                <p>This type of skirt is versatile and can be worn for both casual and formal occasions.</p>
+                                <div class="collection-price">From $25</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img style="margin-top:10px;"src="Images/skirt-bg6.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Asymmetrical hem skirt</h3>
+                                <p>The skirt has a high waist and falls to a midi or maxi length, making it suitable for formal or semi-formal occasions.</p>
+                                <div class="collection-price">From $30</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/skirt-bg7.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Lace skirt</h3>
+                                <p>The skirt in the image is a white lace skirt with an asymmetrical hemline.</p>
+                                <div class="collection-price">From $10</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/skirt-bg8.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Pleated mini skirt</h3>
+                                <p>This is a pleated mini skirt with a lace trim at the bottom.</p>
+                                <div class="collection-price">From $18</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/skirt-bg9.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Pleated mini skirt</h3>
+                                <p>This is a pleated mini skirt with a lace trim at the bottom.</p>
+                                <div class="collection-price">From $15</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/skirt-bg10.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Lace skirt</h3>
+                                <p>The skirt in the image is a white lace skirt with an asymmetrical hemline.</p>
+                                <div class="collection-price">From $10</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="jean" class="section">
+        <div class="container">
+            <h2 class="section-title">Jean</h2>
+            <p class="section-subtitle">Discover our latest arrivals featuring contemporary designs that blend classic elegance with modern sophistication.</p>
+            <div class="collections-container">
+                <button class="collections-nav collections-prev" id="collections-prev">‹</button>
+                <button class="collections-nav collections-next" id="collections-next">›</button>
+                <div class="collections-wrapper">
+                    <div class="collections-grid">
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/jean10.jpg" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Pink wide-leg</h3>
+                                <p>The jeans are made from denim fabric and feature a unique pink wash.</p>
+                                <div class="collection-price">From $15</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/jean-bg1.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Wide-Leg</h3>
+                                <p>They are made from denim fabric, which is durable and versatile.</p>
+                                <div class="collection-price">From $20</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/jean-bg2.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Wide-Leg</h3>
+                                <p>They are made from denim fabric and feature classic five-pocket styling with a button and zip closure.</p>
+                                <div class="collection-price">From $15</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/jean-bg3.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Wide-Leg Cargo</h3>
+                                <p>These jeans are wide-leg denim pants featuring cargo pockets on both sides.</p>
+                                <div class="collection-price">From $20</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/jean-bg4.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Wide-Leg</h3>
+                                <p>These wide-leg jeans are made from denim fabric, featuring a high waist and a button closure.</p>
+                                <div class="collection-price">From $29</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/jean-bg5.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Wide-Leg</h3>
+                                <p>They are made from denim fabric, which is durable and versatile.</p>
+                                <div class="collection-price">From $20</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/jean-bg6.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Wide-Leg</h3>
+                                <p>Wide-leg jeans are characterized by their loose fit from the waist down to the hem, providing a relaxed.</p>
+                                <div class="collection-price">From $25</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/jean-bg7.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Flared</h3>
+                                <p>They are typically made from denim fabric and have a high-waisted design with front and back pockets.</p>
+                                <div class="collection-price">From $2O</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/jean-bg8.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Wide-Leg Gradient</h3>
+                                <p>They feature a high waist and pleats near the waistband, giving them a stylish and modern look. </p>
+                                <div class="collection-price">From $30</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/jean-bg9.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Cargo</h3>
+                                <p>The style is casual and functional, suitable for everyday wear.</p>
+                                <div class="collection-price">From $25</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pant" class="section">
+        <div class="container">
+            <h2 class="section-title">Pants</h2>
+            <p class="section-subtitle">Discover our latest arrivals featuring contemporary designs that blend classic elegance with modern sophistication.</p>
+            <div class="collections-container">
+                <button class="collections-nav collections-prev" id="collections-prev">‹</button>
+                <button class="collections-nav collections-next" id="collections-next">›</button>
+                <div class="collections-wrapper">
+                    <div class="collections-grid">
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/pant-bg1.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3> High-Waisted Wide-Leg</h3>
+                                <p>They feature a clean, tailored look with a front zipper and belt loops.</p>
+                                <div class="collection-price">From $50</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/pant-bg2.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Wide-Leg High-Waisted</h3>
+                                <p>The fabric appears to be a solid dark color, likely black, which makes them versatile for various occasions.</p>
+                                <div class="collection-price">From $30</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/pant-bg3.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Wide-Leg</h3>
+                                <p>They are designed to be loose-fitting and comfortable, suitable for casual or semi-formal occasions.</p>
+                                <div class="collection-price">From $35</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/pant-bg4.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Wrap-Around Wide-Leg </h3>
+                                <p>These pants feature a wide-leg design with a unique wrap-around style that is secured with a belt.</p>
+                                <div class="collection-price">From $39</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/pant-bg5.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Wide-leg</h3>
+                                <p>The pants have a high waist and a relaxed fit, making them suitable for casual or semi-formal occasions.</p>
+                                <div class="collection-price">From $30</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/pant-bg6.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>High-Waisted Wide-Leg</h3>
+                                <p>The pants feature a high waist and a unique overlay that creates an asymmetrical look.</p>
+                                <div class="collection-price">From $25</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/pant-bg7.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Wide-Leg</h3>
+                                <p>hese are high-waisted, wide-leg pants with a tailored fit at the waist and hips, </p>
+                                <div class="collection-price">From $20</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/pant-bg8.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Wide-Leg</h3>
+                                <p>Wide-leg pants are a stylish and comfortable option for both casual and formal occasions.</p>
+                                <div class="collection-price">From $20</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/pant-bg9.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Wide-Leg Wrap</h3>
+                                <p>These are beige wide-leg pants featuring a unique wrap-around design with a tie at the waist.</p>
+                                <div class="collection-price">From $50</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/pant-bg10.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>High-Slit Flared</h3>
+                                <p>The design is modern and stylish, suitable for various occasions.</p>
+                                <div class="collection-price">From $20</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="hight-heel" class="section">
+        <div class="container">
+            <h2 class="section-title">Hight Heels</h2>
+            <p class="section-subtitle">Discover our latest arrivals featuring contemporary designs that blend classic elegance with modern sophistication.</p>
+            <div class="collections-container">
+                <button class="collections-nav collections-prev" id="collections-prev">‹</button>
+                <button class="collections-nav collections-next" id="collections-next">›</button>
+                <div class="collections-wrapper">
+                    <div class="collections-grid">
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/hh-bg1.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Mary Jane Pumps</h3>
+                                <p>They feature a strap across the instep and a rounded toe. </p>
+                                <div class="collection-price">From $100</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/hh-bg2.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Chunky Platform Heels</h3>
+                                <p> These high heels feature a chunky platform and a thick block heel, providing both height and stability.</p>
+                                <div class="collection-price">From $120</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/hh-bg3.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Chunky Platform Heels</h3>
+                                <p> These high heels feature a chunky platform and a thick block heel, providing both height and stability.</p>
+                                <div class="collection-price">From $110</div>
+                            </div>
+                        </div>
+                       <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/hh-bg4.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Chunky Platform Heels</h3>
+                                <p>These high heels are designed for fashion and style, offering a bold look with their thick heel and platform.</p>
+                                <div class="collection-price">From $120</div>
+                            </div>
+                        </div>
+                       <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/h-bg5.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Gold Strappy Block Heel</h3>
+                                <p>The heel height is moderate, making them suitable for various occasions, from casual outings to formal events.</p>
+                                <div class="collection-price">From $115</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/hh-bg6.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Block heel sandals</h3>
+                                <p>These block heel sandals feature a chunky heel for stability, an open toe design, and an ankle strap for secure fit.</p>
+                                <div class="collection-price">From $125</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/hh-bg7.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>light blue high heels</h3>
+                                <p>These high heels are elegant and suitable for formal occasions. </p>
+                                <div class="collection-price">From $100</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/hh-bg8.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Versace </h3>
+                                <p>Versace high heels with pointed toe, stiletto heel, and gold-embellished ankle strap in lavender patent leather.</p>
+                                <div class="collection-price">From $200</div>
+                            </div>
+                        </div>
+                       <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/hh-bg9.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Saint Laurent Opyum Sandals</h3>
+                                <p>They feature a sleek black design with the iconic YSL logo forming the heel.</p>
+                                <div class="collection-price">From $380</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/hh-bg10.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>A pointed toe</h3>
+                                <p>The heels are stiletto style, which means they are tall and thin.</p>
+                                <div class="collection-price">From $128</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="snacker" class="section">
+        <div class="container">
+            <h2 class="section-title">Snackers</h2>
+            <p class="section-subtitle">Discover our latest arrivals featuring contemporary designs that blend classic elegance with modern sophistication.</p>
+            <div class="collections-container">
+                <button class="collections-nav collections-prev" id="collections-prev">‹</button>
+                <button class="collections-nav collections-next" id="collections-next">›</button>
+                <div class="collections-wrapper">
+                    <div class="collections-grid">
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/sk-bg1.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Nike Sneakers</h3>
+                                <p>These sneakers feature a combination of beige and brown colors with a mesh upper for breathability and a cushioned sole for comfort.</p>
+                                <div class="collection-price">From $135</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/sk-bg2.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>New Balance Sneakers</h3>
+                                <p>Luxurious silk blouses perfect for office or evening weara mesh and synthetic upper for breathability and durability.</p>
+                                <div class="collection-price">From $120</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/sk-bg3.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3> Valentino Sneakers</h3>
+                                <p>They are designed with a comfortable, chunky sole and a lace-up front for a secure fit.</p>
+                                <div class="collection-price">From $110</div>
+                            </div>
+                        </div>
+                       <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/sk-bg4.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Louis Vuitton</h3>
+                                <p>The sneakers have a monogram-embossed leather upper, a thick rubber sole, and gold-tone eyelets. </p>
+                                <div class="collection-price">From $85</div>
+                            </div>
+                        </div>
+                       <div class="collection-card fade-in">
+                            <div class="collection-image">
+                               <img src="Images/sk-bg5.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>loafers</h3>
+                                <p>They have a chunky sole and a combination of white and pink colors, making them a fashionable choice for casual wear.</p>
+                                <div class="collection-price">From $28</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/sk-bg6.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>White Sneakers</h3>
+                                <p>They feature a lace-up closure and a comfortable sole, making them suitable for casual wear</p>
+                                <div class="collection-price">From $87</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/sk-bg7.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Converse</h3>
+                                <p>These sneakers are likely from the Converse Run Star Hike collection, known for their unique platform sole and classic Converse design.</p>
+                                <div class="collection-price">From $220</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/sk-bg8.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Nike Sneakers</h3>
+                                <p>They have a low-top design with a padded collar and tongue for added comfort. The sneakers also have a rubber outsole for better traction and durability.</p>
+                                <div class="collection-price">From $110</div>
+                            </div>
+                        </div>
+                       <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/sk-bg9.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3> Black Platform Boots</h3>
+                                <p>The boots are made of synthetic leather and have a rugged, stylish appearance suitable for casual and edgy outfits.</p>
+                                <div class="collection-price">From $150</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/sk-bg10.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Women's Fur-Lined Boots</h3>
+                                <p>Women's Fur-Lined Boots</p>
+                                <div class="collection-price">From $120</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+   <section id="shirt" class="section">
+        <div class="container">
+            <h2 class="section-title">Shirts</h2>
+            <p class="section-subtitle">Discover our latest arrivals featuring contemporary designs that blend classic elegance with modern sophistication.</p>
+            <div class="collections-container">
+                <button class="collections-nav collections-prev" id="collections-prev">‹</button>
+                <button class="collections-nav collections-next" id="collections-next">›</button>
+                <div class="collections-wrapper">
+                    <div class="collections-grid">
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/s-bg1.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Striped button-up shirt</h3>
+                                <p> It appears to be made of a lightweight cotton fabric, making it suitable for casual or semi-casual wear.</p>
+                                <div class="collection-price">From $20</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                 <img src="Images/s-bg2.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Short-sleeve</h3>
+                                <p>It appears to be made from a smooth, possibly synthetic fabric, giving it a sleek and modern look.</p>
+                                <div class="collection-price">From $10</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                 <img src="Images/s-bg3.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Short-sleeve blouse</h3>
+                                <p>It has a button closure and a slightly cropped length, giving it a stylish and modern look.</p>
+                                <div class="collection-price">From $15</div>
+                            </div>
+                        </div>
+                       <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/s-bg4.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Cropped jacket</h3>
+                                <p>It is made from a high-quality fabric that provides a sophisticated look.</p>
+                                <div class="collection-price">From $35</div>
+                            </div>
+                        </div>
+                       <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/s-bg5.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Off-shoulder ribbed </h3>
+                                <p>The shirt is designed to be form-fitting and stylish, suitable for casual or semi-formal occasions.</p>
+                                <div class="collection-price">From $28</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                 <img src="Images/s-bg6.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Off-Shoulder Sweater</h3>
+                                <p>The sweater has long sleeves and a relaxed fit, making it suitable for casual wear. </p>
+                                <div class="collection-price">From $33</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                <img src="Images/s-bg7.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Pink sweater</h3>
+                                <p>The sweater has a cropped style with a high-low hemline, making it suitable for casual wear.</p>
+                                <div class="collection-price">From $29</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                 <img src="Images/s-bg8.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Cropped sweater</h3>
+                                <p>It has long sleeves and a ribbed hem and cuffs, providing a snug fit.</p>
+                                <div class="collection-price">From $18</div>
+                            </div>
+                        </div>
+                       <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                 <img src="Images/s-bg9.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Cropped sweater</h3>
+                                <p>The sweater features a unique design with overlapping fabric in the front, creating a stylish and modern look.</p>
+                                <div class="collection-price">From $50</div>
+                            </div>
+                        </div>
+                        <div class="collection-card fade-in">
+                            <div class="collection-image">
+                                 <img src="Images/s-bg10.png" alt="">
+                            </div>
+                            <div class="collection-content">
+                                <h3>Cropped sweater</h3>
+                                <p>The material appears to be knit, providing a cozy and stylish look.</p>
+                                <div class="collection-price">From $30</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Customer Care</h3>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Care Instructions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="#">About Élégante</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <ul>
+                        <li><a href="#">Style Blog</a></li>
+                        <li><a href="#">Lookbook</a></li>
+                        <li><a href="#">Store Locator</a></li>
+                        <li><a href="#">Personal Styling</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/" class="social-icon"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-threads"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Élégante. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+
+    
+</body>
+</html>
+<script src="script.js"></script>
