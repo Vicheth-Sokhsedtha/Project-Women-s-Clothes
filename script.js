@@ -144,9 +144,45 @@ document.addEventListener("DOMContentLoaded", function () {
       a.setAttribute('href', '#snacker');
     }
   });
+
+  // ========= LOGIN / LOGOUT TOGGLE =========
+  const loginBtn = document.getElementById('loginBtn');
+  
+  function updateLoginButton() {
+    if (!loginBtn) return;
+    const isLoggedIn = localStorage.getItem('isLoggedIn') === 'true';
+    
+    if (isLoggedIn) {
+      loginBtn.textContent = 'Logout';
+      loginBtn.style.display = 'show';
+      // Remove parent link so button click doesn't go to login page
+      const parentLink = loginBtn.closest('a');
+      if (parentLink) {
+        parentLink.removeAttribute('href');
+      }
+      
+      loginBtn.onclick = function(e) {
+        e.preventDefault();
+        // Logout: clear localStorage and reload
+        localStorage.removeItem('isLoggedIn');
+        location.reload();
+      };
+    } else {
+      loginBtn.textContent = 'Login';
+      loginBtn.onclick = null;
+      // Restore href if it was removed
+      const parentLink = loginBtn.closest('a');
+      if (parentLink) {
+        parentLink.setAttribute('href', '/login.html');
+      }
+    }
+  }
+  
+  updateLoginButton();
 });
+
+// ========= CARD CLICK MODAL (separate DOMContentLoaded) =========
 document.addEventListener("DOMContentLoaded", function () {
-   // ---- Card Click: Show Price, Quantity, and Total ----
   document.querySelectorAll('.collection-card').forEach(card => {
     card.addEventListener('click', function (e) {
       if (document.getElementById('card-modal-overlay')) return;
@@ -240,8 +276,7 @@ document.addEventListener("DOMContentLoaded", function () {
         qrModal.style.textAlign = "center";
         qrModal.style.position = "relative";
 
-        // You can replace qrImageSrc with your own QR image URL or generation logic
-        const qrImageSrc = "Images/QR.jpg"; // place your QR code image here
+        const qrImageSrc = "Images/QR.jpg";
 
         qrModal.innerHTML = `
           <button id="close-qr-modal-btn" style="position:absolute; top:10px; right:15px; background:none; border:none; font-size:1.5rem; color:#d81b60; cursor:pointer;">&times;</button>
@@ -266,18 +301,4 @@ document.addEventListener("DOMContentLoaded", function () {
       overlay.onclick = e => { if (e.target === overlay) overlay.remove(); };
     });
   });
-  });
-// On page load: hide button if already clicked
-    if (localStorage.getItem('loginClicked') === 'true') {
-        document.getElementById('loginBtn').style.display = 'none';
-    }
-
-    // On click: set flag and hide button
-    document.getElementById('loginBtn').addEventListener('click', function() {
-        localStorage.setItem('loginClicked', 'true');
-        this.style.display = 'none';
-    });
-    // Hide the login button if user is already logged in
-        if (localStorage.getItem('isLoggedIn') === 'true') {
-            document.getElementById('loginBtn').style.display = 'none';
-        }
+});

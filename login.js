@@ -125,7 +125,7 @@ login.addEventListener('click', function (e) {
   }
   
   // Simulate login success
-  
+  localStorage.setItem('isLoggedIn', 'true');
   window.location.href = 'index.html';
   
 });
